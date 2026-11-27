@@ -483,7 +483,7 @@ def verify_lidar_camera_projection(show_plots=False):
 
 def verify_kitti_projection(show_plots=False):
     print("\n=== KITTI 标定与外参扰动 ===")
-    project_root = Path(__file__).resolve().parent.parent
+    project_root = Path(__file__).resolve().parent.parent.parent
     sample_dir = project_root / "data" / "kitti_sample"
 
     sample_id = "000000"
